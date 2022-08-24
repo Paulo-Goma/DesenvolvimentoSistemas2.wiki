@@ -4,3 +4,5 @@ Luis G. Candinho
 Luma Maeda
 Paulo Goma
 Vitor Ferreira
+
+Currículo:
