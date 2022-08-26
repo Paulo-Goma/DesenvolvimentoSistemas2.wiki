@@ -14,3 +14,5 @@ Luma Kimie Nakamura Maeda
 Vitor Ferreira
 * Presto suporte aos clientes internos e externos.
 * Tenho experiência em mexer com hardware e software.
+* Desenvolvi Website em HTML, CSS e JavaScript.
+* Conhecimento no sistema operacional Windows. 
