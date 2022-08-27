@@ -16,3 +16,12 @@ Vitor Ferreira
 * Tenho experiência em mexer com hardware e software.
 * Desenvolvi Website em HTML, CSS e JavaScript.
 * Conhecimento no sistema operacional Windows. 
+
+
+
+Paulo
+* Bacharel em lazer e turismo/Universidade de São Paulo
+* curso técnico em informática/Fundação Bradesco
+* Pacote office
+* Python, Html/Css/Javascript, Java
+* Inglês avançado, espanhol intermediário, francês/alemão básico
