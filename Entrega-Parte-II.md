@@ -1,3 +1,3 @@
 Parte II
 
-![Parte II](https://cdn.discordapp.com/attachments/901462983610355773/1013669953381077083/Diagrama_sem_nome_5.jpg)
+![Diagrama_sem_nome](https://user-images.githubusercontent.com/100805576/187315430-4e3e1347-f468-42a9-b232-94d3731a3e5d.jpg)
