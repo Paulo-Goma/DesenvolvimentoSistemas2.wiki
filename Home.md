@@ -7,6 +7,9 @@ Vitor Ferreira
 
 link do diagrama:
 https://app.diagrams.net/#G15z53nSsgUBFclhizdBMnh5ogrhQeVykP
+
+***
+
 diagrama de dominio:
 https://app.diagrams.net/?libs=general;uml#G1ftFBx_W0VGzGxGss-QDPRny6IZw4u40V
 
