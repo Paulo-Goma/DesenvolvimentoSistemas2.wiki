@@ -1,1 +1,1 @@
-Domínio
+diagrama de classe de Domínio
