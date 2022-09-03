@@ -6,7 +6,7 @@ Paulo Goma
 Vitor Ferreira
 
 link do diagrama:
-https://app.diagrams.net/#G15z53nSsgUBFclhizdBMnh5ogrhQeVykP
+https://drive.google.com/file/d/15z53nSsgUBFclhizdBMnh5ogrhQeVykP/view?usp=sharing
 
 ***
 
