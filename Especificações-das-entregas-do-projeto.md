@@ -24,3 +24,19 @@ Procure identificar já os atores (entidades ativas) do domínio.
 Faça uso extenso dos recursos que os diversos tipos de associação, multiplicidade e papeis para prover uma  representação do cenário do dóminio do negócio que sua proposta de tema esta inserida.
 
 ***
+
+(Projeto) Elaborar o Modelo de casos de uso e o protótipo da aplicação
+Nesta entrega você deve elaborar os seguintes artefatos e publica na WIKI, que são:
+
+1. Diagrama de Casos de Uso
+
+2. Especificação de um caso de uso principal (casos de uso que fazem parte do negócio) para cada componente do grupo - ou seja se o grupo tem três elementos, devem ser especificado três casos de uso, se o grupo tem 4 elementos devem ser espeficicados 4 casos de uso
+
+3. Elaboração do protótipo em Figma para suportar a realização dos casos de uso de negócio.
+
+4. Poste o Link aqui da WIKI.
+
+Seguir o template de especificação de caso de uso anexo a tarefa.
+
+
+***
