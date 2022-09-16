@@ -15,7 +15,7 @@
 
 ***
 
-* disponibilizar bicicleta; | (??? parece o alugar bicicleta)
+* disponibilizar bicicleta; | (??? parece o alugar bicicleta =D)
 
 ***
 
