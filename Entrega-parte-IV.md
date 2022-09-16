@@ -23,7 +23,7 @@
 
 ***
 
-* substituir bicicleta;
+* substituir bicicleta danificada;
 
 ***
 
