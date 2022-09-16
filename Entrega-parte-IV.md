@@ -23,6 +23,10 @@
 
 ***
 
+* substituir bicicleta;
+
+***
+
 * devolver bicicleta;
 
 ***
