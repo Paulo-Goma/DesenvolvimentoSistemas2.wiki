@@ -16,6 +16,8 @@
 ***
 
 * disponibilizar bicicleta; | (??? parece o alugar bicicleta =D)
+1. nós;
+2. empresas;
 
 ***
 
@@ -27,7 +29,9 @@
 
 ***
 
-* devolver bicicleta;
+* devolver bicicleta:
+1. nós;
+2. cliente;
 
 ***
 
