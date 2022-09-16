@@ -6,4 +6,5 @@ alugar bicicleta;
 devolver bicicleta;
 efetuar pagamento;
 consertar bicicleta;
-solicitar 
+solicitar retirada de bicicleta com defeito/avaria;
+
