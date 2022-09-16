@@ -15,7 +15,7 @@
 
 ***
 
-* disponibilizar bicicleta;
+* disponibilizar bicicleta; | (??? parece o alugar bicicleta)
 
 ***
 
