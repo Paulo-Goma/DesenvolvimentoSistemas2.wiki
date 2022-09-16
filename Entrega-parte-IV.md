@@ -3,11 +3,29 @@
 ***
 
 * alugar bicicleta;
+
+***
+
 * solicitar retirada de bicicleta com defeito/avaria;
+
+***
+
 * efetuar pagamento;
+
+***
+
 * disponibilizar bicicleta;
+
+***
+
 * consertar bicicleta;
+
+***
+
 * devolver bicicleta;
+
+***
+
 
 
 
