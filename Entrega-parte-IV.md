@@ -7,6 +7,7 @@
 ***
 
 * solicitar retirada de bicicleta com defeito/avaria;
+| analisar se a empresa ou cliente quem faz a solicitação;
 
 ***
 
