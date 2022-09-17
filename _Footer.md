@@ -25,3 +25,6 @@ Paulo
 * Pacote office
 * Python, Html/Css/Javascript, Java
 * Inglês avançado, espanhol intermediário, francês/alemão básico
+
+![Diagrama sem nome drawio (2)](https://user-images.githubusercontent.com/93800646/190844236-d66012da-945b-4e45-94ca-0465b1459917.png)
+
