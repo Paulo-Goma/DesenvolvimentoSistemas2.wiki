@@ -26,5 +26,5 @@ Paulo
 * Python, Html/Css/Javascript, Java
 * Inglês avançado, espanhol intermediário, francês/alemão básico
 
-Link do figma: https://www.figma.com/file/50P7LWjcwPO8dY8uMXMgP1/Untitled?node-id=0%3A1
+
 
