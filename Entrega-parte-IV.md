@@ -2,7 +2,7 @@
 
 ***
 
-* alugar bicicleta;
+* alugar bicicleta; ok
 
 ***
 
@@ -11,7 +11,7 @@
 
 ***
 
-* efetuar pagamento;
+* efetuar pagamento; ok
 
 ***
 
@@ -21,7 +21,7 @@
 
 ***
 
-* consertar bicicleta;
+* consertar bicicleta; ok
 
 ***
 
@@ -29,7 +29,7 @@
 
 ***
 
-* devolver bicicleta:
+* devolver bicicleta: ok
 1. nós;
 2. cliente;
 
