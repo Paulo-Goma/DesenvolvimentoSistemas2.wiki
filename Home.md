@@ -5,8 +5,8 @@ Luma Maeda-
 Paulo Goma-
 Vitor Ferreira
 
-link do diagrama:
-https://drive.google.com/file/d/15z53nSsgUBFclhizdBMnh5ogrhQeVykP/view?usp=sharing
+link do diagrama de atividades:
+https://app.diagrams.net/#G15z53nSsgUBFclhizdBMnh5ogrhQeVykP
 
 ***
 
