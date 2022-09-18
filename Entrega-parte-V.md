@@ -14,6 +14,7 @@ https://docs.google.com/document/d/1_PEs6qCeEF-kiLJDobqr-9r39ehcT6FL/edit?usp=sh
 ***
 
 2-efetuar pagamento
+[Arquivo](https://docs.google.com/document/d/1DhdY6jae4UTULzkiTfGr2WbZxb3VrH3P/edit?usp=sharing&ouid=116193119388517722045&rtpof=true&sd=true)
 
 ***
 3-escolher plano
