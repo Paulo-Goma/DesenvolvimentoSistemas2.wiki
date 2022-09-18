@@ -9,15 +9,17 @@ https://docs.google.com/document/d/1_PEs6qCeEF-kiLJDobqr-9r39ehcT6FL/edit?usp=sh
 
 ***
 1- alugar bicicleta
-[Arquivo](https://docs.google.com/document/d/1k_JNxdY0wRYiGtmmOJ6CQj607xFPM30b/edit?usp=sharing&ouid=116193119388517722045&rtpof=true&sd=true)
+[Arquivo alugar bicicleta](https://docs.google.com/document/d/1k_JNxdY0wRYiGtmmOJ6CQj607xFPM30b/edit?usp=sharing&ouid=116193119388517722045&rtpof=true&sd=true)
 
 ***
 
 2-efetuar pagamento
-[Arquivo](https://docs.google.com/document/d/1DhdY6jae4UTULzkiTfGr2WbZxb3VrH3P/edit?usp=sharing&ouid=116193119388517722045&rtpof=true&sd=true)
+[Arquivo efetuar pagamento](https://docs.google.com/document/d/1DhdY6jae4UTULzkiTfGr2WbZxb3VrH3P/edit?usp=sharing&ouid=116193119388517722045&rtpof=true&sd=true)
 
 ***
 3-escolher plano
+[Arquivo escolher plano](https://docs.google.com/document/d/1rXU4ygrghSmPf5Yy8K6FpznxHn2gc7ZL/edit?usp=sharing&ouid=116193119388517722045&rtpof=true&sd=true)
 
 ***
 4-selecionar bicicleta
+[Arquivo selecionar bicicleta](https://docs.google.com/document/d/12fzp0l2oOpVcZTcuZ5Kgw4PfiRoTvOIr/edit?usp=sharing&ouid=116193119388517722045&rtpof=true&sd=true)
