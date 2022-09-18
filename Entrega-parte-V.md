@@ -9,6 +9,7 @@ https://docs.google.com/document/d/1_PEs6qCeEF-kiLJDobqr-9r39ehcT6FL/edit?usp=sh
 
 ***
 1- alugar bicicleta
+[https://docs.google.com/document/d/1k_JNxdY0wRYiGtmmOJ6CQj607xFPM30b/edit?usp=sharing&ouid=116193119388517722045&rtpof=true&sd=true](Arquivo)
 
 ***
 
