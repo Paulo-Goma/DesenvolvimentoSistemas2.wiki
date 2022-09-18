@@ -7,7 +7,7 @@ Caso de uso e protótipo
 especificação de requisitos de software:
 
 ***
-1- alugar de bicicleta
+1- alugar bicicleta
 
 ***
 
