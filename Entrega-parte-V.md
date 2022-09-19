@@ -8,18 +8,34 @@ especificação de requisitos de software/casos de uso:
 https://docs.google.com/document/d/1_PEs6qCeEF-kiLJDobqr-9r39ehcT6FL/edit?usp=sharing&ouid=116193119388517722045&rtpof=true&sd=true
 
 ***
+Feito pelo Paulo Goma
 1- alugar bicicleta
 [Arquivo alugar bicicleta](https://docs.google.com/document/d/1k_JNxdY0wRYiGtmmOJ6CQj607xFPM30b/edit?usp=sharing&ouid=116193119388517722045&rtpof=true&sd=true)
 
-***
+![Captura de Tela (8)](https://user-images.githubusercontent.com/100802150/191072534-5f1ecd50-99d1-4e6e-b628-a462f8ee1304.png)
 
+
+***
+Feito pelo Vitor Ferreira
 2-efetuar pagamento
 [Arquivo efetuar pagamento](https://docs.google.com/document/d/1DhdY6jae4UTULzkiTfGr2WbZxb3VrH3P/edit?usp=sharing&ouid=116193119388517722045&rtpof=true&sd=true)
 
+
+![Captura de Tela (10)](https://user-images.githubusercontent.com/100802150/191072608-a189c63a-de6f-4442-8f1f-8771ce6666e7.png)
+
 ***
+Feito pela Luma Maeda
 3-escolher plano
 [Arquivo escolher plano](https://docs.google.com/document/d/1rXU4ygrghSmPf5Yy8K6FpznxHn2gc7ZL/edit?usp=sharing&ouid=116193119388517722045&rtpof=true&sd=true)
 
+
+![Captura de Tela (5)](https://user-images.githubusercontent.com/100802150/191072660-919d8491-bf6d-4106-b27d-45073d170fc6.png)
+
+
 ***
+Feito pelo Luis Candinho
 4-selecionar bicicleta
 [Arquivo selecionar bicicleta](https://docs.google.com/document/d/12fzp0l2oOpVcZTcuZ5Kgw4PfiRoTvOIr/edit?usp=sharing&ouid=116193119388517722045&rtpof=true&sd=true)
+
+
+![Captura de Tela (9)](https://user-images.githubusercontent.com/100802150/191072712-434fe156-70fd-4527-9a42-da7e89254a66.png)
