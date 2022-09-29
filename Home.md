@@ -6,7 +6,7 @@ Paulo Goma-
 Vitor Ferreira
 
 ***
-ENTREGA FINAL DIA 02/OUTUBRO(DOMINGO)
+## ENTREGA FINAL DIA **02/OUTUBRO**(DOMINGO)
 ***
 
 
