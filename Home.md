@@ -5,6 +5,12 @@ Luma Maeda-
 Paulo Goma-
 Vitor Ferreira
 
+***
+ENTREGA FINAL DIA 02/OUTUBRO(DOMINGO)
+***
+
+
+
 link do diagrama de atividades:
 https://app.diagrams.net/#G15z53nSsgUBFclhizdBMnh5ogrhQeVykP
 
