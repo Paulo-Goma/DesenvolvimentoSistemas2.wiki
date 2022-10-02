@@ -1,3 +1,21 @@
+Nesta semana vocês devem fazer as correções solicitadas no projeto. 
+
+Para isso, vocês devem:
+
+1) Participar da aula e tirar as dúvidas
+
+2) Entender melhor a jornada das entidades de negócio que existem no projeto de vocês
+
+3) Estudar como elaborar diagrama de classes de dominio
+
+4) Estudar Diagrama de casos de uso e especificação de casos de uso
+
+Vamos alinhar essas entregas para melhorar a especificação  do projeto para avançar nas próximas entregas e essas notas!
+
+
+
+***
+
 Entrega Wiki - Projeto - Contribuição Individual e do Grupo
 Neste link, vocês deve entregar:
 
@@ -70,3 +88,4 @@ Seguir o template de especificação de caso de uso anexo a tarefa.
 
 
 ***
+
