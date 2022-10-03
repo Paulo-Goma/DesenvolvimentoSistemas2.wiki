@@ -10,10 +10,10 @@ https://docs.google.com/document/d/1_PEs6qCeEF-kiLJDobqr-9r39ehcT6FL/edit?usp=sh
 
 ***
 
-[1](https://docs.google.com/document/d/16mVodq7Su0rCQwCeVojNCsHoF_fxI2OmjDQRFS_Zejs/edit?usp=sharing)
-[2](https://docs.google.com/document/d/1aclqj5h8_S5mHQUqheoySMULUEVRuQVVDQKvMT9RfOs/edit?usp=sharing)
-[3](https://docs.google.com/document/d/1cZP71tNQRO1EZ3WflfrWAVuDD-Wevqb_QUvp_Iiwi9k/edit?usp=sharing)
-[4](https://docs.google.com/document/d/1b8WFAaCZc061OZzD_9pLPYcRZGVMq2j9AL6UTb_507Q/edit?usp=sharing)
+[1 solicitar](https://docs.google.com/document/d/16mVodq7Su0rCQwCeVojNCsHoF_fxI2OmjDQRFS_Zejs/edit?usp=sharing)
+[2 utilizar](https://docs.google.com/document/d/1aclqj5h8_S5mHQUqheoySMULUEVRuQVVDQKvMT9RfOs/edit?usp=sharing)
+[3 devolver](https://docs.google.com/document/d/1cZP71tNQRO1EZ3WflfrWAVuDD-Wevqb_QUvp_Iiwi9k/edit?usp=sharing)
+[4 avaliar](https://docs.google.com/document/d/1b8WFAaCZc061OZzD_9pLPYcRZGVMq2j9AL6UTb_507Q/edit?usp=sharing)
 ***
 
 Feito pelo Paulo Goma
