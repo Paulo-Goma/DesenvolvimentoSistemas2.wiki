@@ -7,7 +7,6 @@ Caso de uso e protótipo
 
 ***
 especificação de requisitos de software/casos de uso:
-https://docs.google.com/document/d/1_PEs6qCeEF-kiLJDobqr-9r39ehcT6FL/edit?usp=sharing&ouid=116193119388517722045&rtpof=true&sd=true
 
 ***
 
