@@ -1,4 +1,5 @@
 diagrama de classe de Domínio
+![dom](https://cdn.discordapp.com/attachments/434219067008614401/1026333931194290187/Diagrama_de_classe_de_dominio.drawio.png)
 
 ***
 
