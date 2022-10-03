@@ -20,6 +20,10 @@ https://docs.google.com/document/d/1_PEs6qCeEF-kiLJDobqr-9r39ehcT6FL/edit?usp=sh
 ![Captura de Tela (13)](https://user-images.githubusercontent.com/100802150/193510508-871134a1-3933-4440-9160-bb2828e16151.png)
 
 [2 utilizar](https://docs.google.com/document/d/1aclqj5h8_S5mHQUqheoySMULUEVRuQVVDQKvMT9RfOs/edit?usp=sharing)
+
+![Utilizar(bike)](https://user-images.githubusercontent.com/100802150/193510673-63de98c4-a85d-4c5e-aa3f-64f90d82ee58.png)
+
+
 [3 devolver](https://docs.google.com/document/d/1cZP71tNQRO1EZ3WflfrWAVuDD-Wevqb_QUvp_Iiwi9k/edit?usp=sharing)
 [4 avaliar](https://docs.google.com/document/d/1b8WFAaCZc061OZzD_9pLPYcRZGVMq2j9AL6UTb_507Q/edit?usp=sharing)
 ***
