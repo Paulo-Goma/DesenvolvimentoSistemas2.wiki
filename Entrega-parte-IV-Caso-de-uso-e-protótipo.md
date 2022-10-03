@@ -16,7 +16,7 @@ Caso de uso e protótipo
 
 ![Utilizar(bike)](https://user-images.githubusercontent.com/100802150/193510673-63de98c4-a85d-4c5e-aa3f-64f90d82ee58.png)
 
-## VItor ferreira-42143462
+## Vitor ferreira-42143462
 ### Especificação de caso de uso:(https://docs.google.com/document/d/1cZP71tNQRO1EZ3WflfrWAVuDD-Wevqb_QUvp_Iiwi9k/edit?usp=sharing)
 
 ![devolver(bike)](https://user-images.githubusercontent.com/100802150/193510882-3fb6259c-2c19-4ec1-8257-dc75e7476441.png)
@@ -27,4 +27,4 @@ Caso de uso e protótipo
 ![avaliar(bike)](https://user-images.githubusercontent.com/100802150/193510967-d8a44233-c0e4-4a7a-ac8a-e56f50491f65.png)
 
 ***
-## Link do Figma:https://www.figma.com/file/50P7LWjcwPO8dY8uMXMgP1/Prot%C3%B3tipo?node-id=0%3A1
+###  Link do Figma:https://www.figma.com/file/50P7LWjcwPO8dY8uMXMgP1/Prot%C3%B3tipo?node-id=0%3A1
