@@ -10,6 +10,7 @@ especificação de requisitos de software/casos de uso:
 https://docs.google.com/document/d/1_PEs6qCeEF-kiLJDobqr-9r39ehcT6FL/edit?usp=sharing&ouid=116193119388517722045&rtpof=true&sd=true
 
 ***
+
 ![caso de uso](https://cdn.discordapp.com/attachments/434219067008614401/1026372981561241620/caso_de_uso-Pagina-1.drawio_1.png)
 
 ***
@@ -33,6 +34,3 @@ https://docs.google.com/document/d/1_PEs6qCeEF-kiLJDobqr-9r39ehcT6FL/edit?usp=sh
 ![avaliar(bike)](https://user-images.githubusercontent.com/100802150/193510967-d8a44233-c0e4-4a7a-ac8a-e56f50491f65.png)
 
 ***
-
-
-[caso de uso](https://cdn.discordapp.com/attachments/434219067008614401/1026372981561241620/caso_de_uso-Pagina-1.drawio_1.png)
