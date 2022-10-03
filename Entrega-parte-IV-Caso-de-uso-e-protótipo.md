@@ -1,14 +1,6 @@
 ## Data de entrega | Monday, 17 Sept 2022, 23:59
 Caso de uso e protótipo
 
-![Captura de Tela (14)](https://user-images.githubusercontent.com/100802150/193496865-30219737-54ef-4426-87ea-222702585f84.png)
-
-***
-
-***
-especificação de requisitos de software/casos de uso:
-
-***
 
 ![caso de uso](https://cdn.discordapp.com/attachments/434219067008614401/1026372981561241620/caso_de_uso-Pagina-1.drawio_1.png)
 
