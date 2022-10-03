@@ -25,7 +25,13 @@ https://docs.google.com/document/d/1_PEs6qCeEF-kiLJDobqr-9r39ehcT6FL/edit?usp=sh
 
 
 [3 devolver](https://docs.google.com/document/d/1cZP71tNQRO1EZ3WflfrWAVuDD-Wevqb_QUvp_Iiwi9k/edit?usp=sharing)
+
+![devolver(bike)](https://user-images.githubusercontent.com/100802150/193510882-3fb6259c-2c19-4ec1-8257-dc75e7476441.png)
+
 [4 avaliar](https://docs.google.com/document/d/1b8WFAaCZc061OZzD_9pLPYcRZGVMq2j9AL6UTb_507Q/edit?usp=sharing)
+
+![avaliar(bike)](https://user-images.githubusercontent.com/100802150/193510967-d8a44233-c0e4-4a7a-ac8a-e56f50491f65.png)
+
 ***
 
 
