@@ -1,5 +1,6 @@
 diagrama de classe de Domínio
-![image](https://user-images.githubusercontent.com/100802150/188331092-b891deca-6eac-4913-8fb6-2bf1c792b13f.png)
+![image](https://user-images.githubusercontent.com/100802150/193496204-7dac8f88-57d5-456d-9af1-8addfca05a2f.png)
+
 
 ***
 
