@@ -8,13 +8,13 @@ _**Diagrama de Dominio --> Nota 5**_
 
 Rever seguintes ponots
 
-OK --> Contenpma a assinatura do Plano do Bike, entretanto - falta assinatura do PLano  e esta confuso e o Owner tem que assinar também
+OK --> Contempla a assinatura do Plano do Biker, entretanto - falta assinatura do Plano  e está confuso; e o Owner tem que assinar também
 
-NOK --> Tem duas classes Biker  - Rever
+Ñ OK --> Tem duas classes Biker  - Rever
 
 
 
-Bicicleta que o BEM Aluguel esta Solta e tem Registro das transações de Aluguel e Devolução realizadas
+Bicicleta que o BEM Aluguel está, Solta e tem Registro das transações de Aluguel e Devolução realizadas
 
 Não localizei pagamentos referentes as locações rever
 
