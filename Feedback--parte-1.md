@@ -1,10 +1,10 @@
 Publicações de link no Drawio privados não são possíveis de abrir --> Correção realizada baseada nas imagens publicadas
 
-**Diagrama de Atividades - Feedback em aula -- Nota 7**
+_**Diagrama de Atividades - Feedback em aula -- Nota 7**_
 
 PArcialmente adequado até o processo de Reserva --> A partir da Devolução não esta corretamente modelado - falta interação como os outros elementos do ecosistema
 
-**Diagrama de Dominio --> Nota 5**
+_**Diagrama de Dominio --> Nota 5**_
 
 Rever seguintes ponots
 
@@ -18,7 +18,7 @@ Bicicleta que o BEM Aluguel esta Solta e tem Registro das transações de Alugue
 
 Não localizei pagamentos referentes as locações rever
 
-**Diagrama de Casos de USo --> 6**
+_**Diagrama de Casos de USo --> 6**_
 
 - Rever algusn casos de uso que são relacionados e na verdade são passos do outro com Atores secundários, por exemplo
 
@@ -34,7 +34,7 @@ Tem uma modalgem de classes de planos, mas não tem nenhum caso de uso de assina
 
 Especificação e Protótipo
 
-**Luis --> Especificação --> nota 6**
+_**Luis --> Especificação --> nota 6**_
 
 Rever pós condição --> tem outros elementos de informação que são afetados
 
@@ -42,11 +42,11 @@ Rever fluxo principal --> Toda vez que for alugar uma bicicleta tenho que assina
 
 Rever o Fluxo - processo de pagamento envolve ator Secundário
 
-**Prótipo não bate com Fluxo --Nota 6**
+_**Prótipo não bate com Fluxo --Nota 6**_
 
 
 
-**Luma --> Especificação --> nota 5**
+_**Luma --> Especificação --> nota 5**_
 
 Rever pós condição --> tem outros elementos de informação que são afetados
 
@@ -62,11 +62,11 @@ Protótipo não bate com Fluxo --Nota 5 muito simples e os resto
 
 Publicações de link no Drawio privados não são possíveis de abrir --> Correção realizada baseada nas imagens publicadas
 
-Diagrama de Atividades - Feedback em aula -- Nota 7
+_**Diagrama de Atividades - Feedback em aula -- Nota 7**_
 
 PArcialmente adequado até o processo de Reserva --> A partir da Devolução não esta corretamente modelado - falta interação como os outros elementos do ecosistema
 
-**Diagrama de Dominio --> Nota 5**
+_**Diagrama de Dominio --> Nota 5**_
 
 Rever seguintes ponots
 
@@ -80,7 +80,7 @@ Bicicleta que o BEM Aluguel esta Solta e tem Registro das transações de Alugue
 
 Não localizei pagamentos referentes as locações rever
 
-**Diagrama de Casos de USo --> 6**
+_**Diagrama de Casos de USo --> 6**_
 
 - Rever algusn casos de uso que são relacionados e na verdade são passos do outro com Atores secundários, por exemplo
 
@@ -96,7 +96,7 @@ Tem uma modalgem de classes de planos, mas não tem nenhum caso de uso de assina
 
 Especificação e Protótipo
 
-**Luis --> Especificação --> nota 6**
+_**Luis --> Especificação --> nota 6**_
 
 Rever pós condição --> tem outros elementos de informação que são afetados
 
@@ -104,11 +104,11 @@ Rever fluxo principal --> Toda vez que for alugar uma bicicleta tenho que assina
 
 Rever o Fluxo - processo de pagamento envolve ator Secundário
 
-**Prótipo não bate com Fluxo --Nota 6**
+_**Prótipo não bate com Fluxo --Nota 6**_
 
 
 
-**Luma --> Especificação --> nota 5**
+_**Luma --> Especificação --> nota 5**_
 
 Rever pós condição --> tem outros elementos de informação que são afetados
 
@@ -124,7 +124,7 @@ Protótipo não bate com Fluxo --Nota 5 muito simples e os resto
 
 
 
-**Vitor--> Especificação --> nota 5**
+_**Vitor--> Especificação --> nota 5**_
 
 Quem é o Ator Secundário? Alguem é notificado?
 
@@ -136,9 +136,9 @@ Rever fluxo principal --> Cade as açoes do sistema de armazenamento, leitura, c
 
 Rever os fluxos alternativos -tem erro
 
-Protótipo não bate com Fluxo --Nota 5 muito simples e os resto
+_**Protótipo não bate com Fluxo --Nota 5 muito simples e os resto**_
 
-**Paulo --> Especificação --> nota 5**
+_****Paulo --> Especificação --> nota 5****_
 
 Tem certeza que é utilizar bicicletar? è o monitoramento do Uso por parte do Owner???
 
@@ -154,5 +154,5 @@ Cade as açoes do sistema de armazenamento, leitura, calculos,,,,,
 
 Rever os fluxos alternativos -tem erro
 
-**Protótipo não bate com Fluxo --Nota 5 muito simples e os resto**
+_**Protótipo não bate com Fluxo --Nota 5 muito simples e os resto**_
 
