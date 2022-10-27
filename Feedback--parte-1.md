@@ -2,7 +2,7 @@ Publicações de link no Drawio privados não são possíveis de abrir --> Corre
 
 _**Diagrama de Atividades - Feedback em aula -- Nota 7**_
 
-PArcialmente adequado até o processo de Reserva --> A partir da Devolução não esta corretamente modelado - falta interação como os outros elementos do ecosistema
+PArcialmente adequado até o processo de Reserva --> A partir da Devolução não esta corretamente modelado - falta interação **como** os outros elementos do ecosistema
 
 _**Diagrama de Dominio --> Nota 5**_
 
