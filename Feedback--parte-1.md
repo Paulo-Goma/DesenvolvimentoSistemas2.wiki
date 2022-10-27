@@ -8,7 +8,7 @@ _**Diagrama de Dominio --> Nota 5**_
 
 Rever seguintes ponots
 
-OK --> Contempla a assinatura do Plano do Biker, entretanto - falta assinatura do Plano  e está confuso; e o Owner tem que assinar também
+OK --> Contempla a assinatura do Plano do Biker, entretanto - falta assinatura do Plano  e está confuso e o Owner tem que assinar também
 
 Ñ OK --> Tem duas classes Biker  - Rever
 
