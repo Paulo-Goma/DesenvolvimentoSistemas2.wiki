@@ -4,7 +4,8 @@
 
  Vitor Ferreira 42143462
 [monitora a bicicleta] (https://app.diagrams.net/#G1NXsiz9hf90ulLg69sxK4Lv5We_HxbpzG)
-![image](https://user-images.githubusercontent.com/93800646/199092154-07a65183-02bc-424f-9e0d-04f89f81e730.png)
+![image](https://user-images.githubusercontent.com/93800646/199100634-3f18b444-ace3-46af-9c0c-db2ab59415a3.png)
+
 
 
 
