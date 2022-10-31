@@ -6,7 +6,7 @@ Vitor Ferreira
 [monitora a bicicleta] (https://app.diagrams.net/#G1NXsiz9hf90ulLg69sxK4Lv5We_HxbpzG)
 
 
-
+</br></br>
 Luma Maeda- 42148057
 
 [Solicitar bicicleta] 
