@@ -1,4 +1,5 @@
 Vitor Ferreira
+
 [analisa condição](https://app.diagrams.net/#G1Yj7mp8AZ5zr6pDOYieeUb4PlviTmghq1)
 
 
@@ -7,6 +8,7 @@ Vitor Ferreira
 
 
 Luma Maeda- 42148057
+
 [Solicitar bicicleta] 
 (https://app.diagrams.net/#G16Qz_Nsyc5dxnXF0Pq03t_UwkQYwM8qIs)
 
