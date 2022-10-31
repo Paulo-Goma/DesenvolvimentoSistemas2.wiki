@@ -6,7 +6,7 @@ Vitor Ferreira [analisa condição](https://app.diagrams.net/#G1Yj7mp8AZ5zr6pDOY
 
 Paulo Goma[avalia serviço](https://app.diagrams.net/#G1C8BNQ374xwZ3UGGAlXV-loKyd26-BS4q)
 
-
+![Avaliar serviço](https://cdn.discordapp.com/attachments/434219067008614401/1036527627307061280/Avaliar_servico.drawio_2.png)
 
 Luma Maeda- 42148057
 
