@@ -10,7 +10,7 @@ Paulo Goma[avalia serviço](https://app.diagrams.net/#G1C8BNQ374xwZ3UGGAlXV-loKy
 
 Luma Maeda- 42148057
 
-[Solicitar bicicleta] 
+[Libera bicicleta] 
 (https://app.diagrams.net/#G16Qz_Nsyc5dxnXF0Pq03t_UwkQYwM8qIs)
 
-![Captura de Tela (29)](https://user-images.githubusercontent.com/100802150/198937034-2f56521c-cb61-4cc5-84b6-5a4ae0ac4dd0.png)
+![Captura de Tela (32)](https://user-images.githubusercontent.com/100802150/198964227-b7b93251-ef10-4f9c-a40e-ea8983656393.png)
