@@ -11,7 +11,7 @@ Caso de uso e protótipo
 
 ![Captura de Tela (13)](https://user-images.githubusercontent.com/100802150/193510508-871134a1-3933-4440-9160-bb2828e16151.png)
 
-## Paulo Goma-42123046
+## Luis Gustavo Candinho-42120004
 ### Especificação de caso de uso:[VERIFICAR estado DA BICICLETA](https://docs.google.com/document/d/1aclqj5h8_S5mHQUqheoySMULUEVRuQVVDQKvMT9RfOs/edit)
 
 ![Utilizar(bike)](https://user-images.githubusercontent.com/100802150/193510673-63de98c4-a85d-4c5e-aa3f-64f90d82ee58.png)
@@ -21,7 +21,7 @@ Caso de uso e protótipo
 
 ![devolver(bike)](https://user-images.githubusercontent.com/100802150/193510882-3fb6259c-2c19-4ec1-8257-dc75e7476441.png)
 
-## Luis Gustavo Candinho-42120004
+## Paulo Goma-42123046
 ### Especificação de caso de uso:[AVALIAR](https://docs.google.com/document/d/1b8WFAaCZc061OZzD_9pLPYcRZGVMq2j9AL6UTb_507Q/edit)
 
 ![avaliar(bike)](https://user-images.githubusercontent.com/100802150/193510967-d8a44233-c0e4-4a7a-ac8a-e56f50491f65.png)
