@@ -1,7 +1,9 @@
 ## Data de entrega | Monday, 17 Sept 2022, 23:59
 Caso de uso e protótipo
 
+[retira bicicleta](https://docs.google.com/document/d/16mVodq7Su0rCQwCeVojNCsHoF_fxI2OmjDQRFS_Zejs/edit?usp=sharing)
 
+----------------------------------------------------------------------------------------------------------------
 ![caso de uso](https://cdn.discordapp.com/attachments/434219067008614401/1026372981561241620/caso_de_uso-Pagina-1.drawio_1.png)
 
 ***
