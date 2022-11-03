@@ -14,7 +14,7 @@ Caso de uso e protótipo
 ![Captura de Tela (13)](https://user-images.githubusercontent.com/100802150/193510508-871134a1-3933-4440-9160-bb2828e16151.png)
 
 ## Luis Gustavo Candinho-42120004
-### Especificação de caso de uso:[VERIFICAR estado DA BICICLETA](https://docs.google.com/document/d/1aclqj5h8_S5mHQUqheoySMULUEVRuQVVDQKvMT9RfOs/edit)
+### Especificação de caso de uso:[DEVOLVER BICICLETA](https://docs.google.com/document/d/1aclqj5h8_S5mHQUqheoySMULUEVRuQVVDQKvMT9RfOs/edit)
 
 ![Utilizar(bike)](https://user-images.githubusercontent.com/100802150/193510673-63de98c4-a85d-4c5e-aa3f-64f90d82ee58.png)
 
