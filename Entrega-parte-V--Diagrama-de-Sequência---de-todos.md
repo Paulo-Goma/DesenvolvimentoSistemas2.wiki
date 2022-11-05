@@ -1,8 +1,7 @@
 Luma Maeda- 42148057
 [Libera bicicleta](https://app.diagrams.net/#G16Qz_Nsyc5dxnXF0Pq03t_UwkQYwM8qIs)
 
-![Captura de Tela (37)](https://user-images.githubusercontent.com/100802150/199401627-8b9d7500-2245-43c6-af31-2350c4d25180.png)
-
+![image](https://user-images.githubusercontent.com/100802150/200100471-fde8b9dc-32eb-4162-8bc2-d0ae8ec59656.png)
 
  Vitor Ferreira 42143462
 [monitora a bicicleta](https://app.diagrams.net/#G1NXsiz9hf90ulLg69sxK4Lv5We_HxbpzG)
