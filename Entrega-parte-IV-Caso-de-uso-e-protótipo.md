@@ -9,7 +9,7 @@ Caso de uso e protótipo
 ***
 
 ##  Luma Maeda-42148057
-### Especificação de caso de uso:[SOLICITAR BIKE](https://docs.google.com/document/d/16mVodq7Su0rCQwCeVojNCsHoF_fxI2OmjDQRFS_Zejs/edit)
+### Especificação de caso de uso:[RETIRAR BIKE](https://docs.google.com/document/d/16mVodq7Su0rCQwCeVojNCsHoF_fxI2OmjDQRFS_Zejs/edit)
 
 ![Captura de Tela (13)](https://user-images.githubusercontent.com/100802150/193510508-871134a1-3933-4440-9160-bb2828e16151.png)
 
