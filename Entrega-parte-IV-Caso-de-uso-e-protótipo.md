@@ -3,7 +3,8 @@ Caso de uso e protótipo
 
 
 ----------------------------------------------------------------------------------------------------------------
-![caso de uso](https://cdn.discordapp.com/attachments/434219067008614401/1026372981561241620/caso_de_uso-Pagina-1.drawio_1.png)
+
+![digrama de caso de uso](https://user-images.githubusercontent.com/100802150/200398721-b12ee22f-fefc-430b-915f-354bd2e9c5c7.png)
 
 ***
 
