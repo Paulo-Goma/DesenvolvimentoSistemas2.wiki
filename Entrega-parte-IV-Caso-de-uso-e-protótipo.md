@@ -1,8 +1,6 @@
 ## Data de entrega | Monday, 17 Sept 2022, 23:59
 Caso de uso e protótipo
 
-![liberar_bicicleta](https://user-images.githubusercontent.com/100802150/200391119-4b03953d-5aa0-4b50-b7d8-de399f34797f.png)
-
 
 ----------------------------------------------------------------------------------------------------------------
 ![caso de uso](https://cdn.discordapp.com/attachments/434219067008614401/1026372981561241620/caso_de_uso-Pagina-1.drawio_1.png)
@@ -10,7 +8,9 @@ Caso de uso e protótipo
 ***
 
 ##  Luma Maeda-42148057
-### Especificação de caso de uso:[RETIRAR BIKE](https://docs.google.com/document/d/16mVodq7Su0rCQwCeVojNCsHoF_fxI2OmjDQRFS_Zejs/edit)
+### Especificação de caso de uso: ![liberar_bicicleta](https://user-images.githubusercontent.com/100802150/200391119-4b03953d-5aa0-4b50-b7d8-de399f34797f.png)
+
+
 
 ![Captura de Tela (13)](https://user-images.githubusercontent.com/100802150/193510508-871134a1-3933-4440-9160-bb2828e16151.png)
 
