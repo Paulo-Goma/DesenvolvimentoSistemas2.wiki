@@ -8,8 +8,7 @@ Caso de uso e protótipo
 ***
 
 ##  Luma Maeda-42148057
-### Especificação de caso de uso: ![liberar_bicicleta](https://user-images.githubusercontent.com/100802150/200391119-4b03953d-5aa0-4b50-b7d8-de399f34797f.png)Especificação de caso de uso: 
-![liberar bicicleta](https://user-images.githubusercontent.com/100802150/200394880-62a222ce-c194-44a8-8641-81436ede5af0.png)
+### Especificação de caso de uso: ![liberar bicicleta](https://user-images.githubusercontent.com/100802150/200394880-62a222ce-c194-44a8-8641-81436ede5af0.png)
 
 
 
@@ -18,7 +17,8 @@ Caso de uso e protótipo
 ### Especificação de caso de uso:[DEVOLVER BICICLETA](https://docs.google.com/document/d/1aclqj5h8_S5mHQUqheoySMULUEVRuQVVDQKvMT9RfOs/edit)
 
 
-![devolver bicicleta](https://user-images.githubusercontent.com/100802150/200393416-c6754a59-af89-4a76-a721-b3a0aabd84ec.png)
+![devolve bicicleta](https://user-images.githubusercontent.com/100802150/200395313-3f9f3ce3-3881-481c-a13c-305bc0162a25.png)
+
 
 ## Vitor ferreira-42143462
 ### Especificação de caso de uso:[MONITORAR BICICLETA](https://docs.google.com/document/d/1cZP71tNQRO1EZ3WflfrWAVuDD-Wevqb_QUvp_Iiwi9k/edit)
