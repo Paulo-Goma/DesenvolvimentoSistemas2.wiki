@@ -2,8 +2,6 @@
 Caso de uso e protótipo
 
 
-----------------------------------------------------------------------------------------------------------------
-
 ![digrama de caso de uso](https://user-images.githubusercontent.com/100802150/200398721-b12ee22f-fefc-430b-915f-354bd2e9c5c7.png)
 
 ***
