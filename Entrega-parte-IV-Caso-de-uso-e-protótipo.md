@@ -11,9 +11,6 @@ Caso de uso e protótipo
 ### Especificação de caso de uso: ![liberar_bicicleta](https://user-images.githubusercontent.com/100802150/200391119-4b03953d-5aa0-4b50-b7d8-de399f34797f.png)
 
 
-
-![Captura de Tela (13)](https://user-images.githubusercontent.com/100802150/193510508-871134a1-3933-4440-9160-bb2828e16151.png)
-
 ## Luis Gustavo Candinho-42120004
 ### Especificação de caso de uso:[DEVOLVER BICICLETA](https://docs.google.com/document/d/1aclqj5h8_S5mHQUqheoySMULUEVRuQVVDQKvMT9RfOs/edit)
 
