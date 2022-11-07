@@ -1,11 +1,8 @@
 Parte III - diagrama de classe de Domínio
 
 https://app.diagrams.net/#G1ftFBx_W0VGzGxGss-QDPRny6IZw4u40V
+![Captura de Tela (44)](https://user-images.githubusercontent.com/100802150/200422202-9a413ac3-dabd-4857-996f-17d12ffd71b8.png)
 
 
-
-![Diagrama de classe de dominio drawio](https://user-images.githubusercontent.com/100802150/200421924-832e5bd2-b11a-4225-9883-4de9f35d0d30.png)
 
 ***
-![Diagrama sem nome drawio](https://user-images.githubusercontent.com/100802150/200422032-00de59fa-ca67-4eb0-b367-7082f46dbe65.png)
-
