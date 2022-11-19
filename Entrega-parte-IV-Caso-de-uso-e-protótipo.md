@@ -23,7 +23,8 @@ Caso de uso e protótipo
 ## Vitor ferreira-42143462
 ### Especificação de caso de uso:[MONITORAR BICICLETA](https://docs.google.com/document/d/1cZP71tNQRO1EZ3WflfrWAVuDD-Wevqb_QUvp_Iiwi9k/edit)
 
-![monitorar bicicleta](https://user-images.githubusercontent.com/100802150/200394043-54c55406-92b2-4883-a42b-34bd5951f509.png)
+![image](https://user-images.githubusercontent.com/93800646/202857646-9d10f3fb-e5b4-4984-997d-1ead6dae11c7.png)
+
 
 
 ## Paulo Goma-42123046
