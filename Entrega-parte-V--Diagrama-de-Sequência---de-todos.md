@@ -6,7 +6,7 @@ Luma Maeda- 42148057
 
  Vitor Ferreira 42143462
 [monitora a bicicleta](https://app.diagrams.net/#G1NXsiz9hf90ulLg69sxK4Lv5We_HxbpzG)
-![image](https://user-images.githubusercontent.com/93800646/199100634-3f18b444-ace3-46af-9c0c-db2ab59415a3.png)
+![image](https://user-images.githubusercontent.com/93800646/202881472-1b946af1-b6b6-4308-ba8b-216e7cb5e916.png)
 
 
 
