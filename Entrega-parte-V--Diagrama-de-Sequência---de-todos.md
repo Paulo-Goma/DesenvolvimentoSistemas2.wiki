@@ -1,6 +1,6 @@
 Luma Maeda- 42148057
 [Libera bicicleta](https://app.diagrams.net/#G16Qz_Nsyc5dxnXF0Pq03t_UwkQYwM8qIs)
-![image](https://user-images.githubusercontent.com/100802150/202887232-b28ab305-3cd6-4cc7-81a1-8946426d9e7e.png)
+![Captura de Tela (60)](https://user-images.githubusercontent.com/100802150/202887281-6deb76ef-6215-4087-8efc-59ee8252ce62.png)
 
 
 
