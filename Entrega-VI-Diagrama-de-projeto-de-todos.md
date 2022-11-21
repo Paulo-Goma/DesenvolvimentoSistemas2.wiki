@@ -1,6 +1,6 @@
 Vitor Ferreira:
 https://app.diagrams.net/#G10o4EdEPh2TaLUDIHHNjLFnMNL9ZiIXj3
-![image](https://user-images.githubusercontent.com/93800646/202934743-77173f3c-31b6-4f34-8c35-2c251ef21d4d.png)
+![image](https://user-images.githubusercontent.com/93800646/202952356-d7cf97c3-53db-4bdf-aa7c-a82d050cc379.png)
 
 
 Luma Maeda
