@@ -10,3 +10,6 @@ https://app.diagrams.net/#G1KVa8VYybNZ1fpp15D4XvjrxfDVCSZT9Y
 
 Paulo
 [Avaliar](https://app.diagrams.net/#G1ZuOV8SYuhR8Hh-kwSCrITUzbMaYjecrO)
+
+Luis Candinho
+![image](https://user-images.githubusercontent.com/100805576/202936625-7f370086-e4ba-4429-880e-28d18abed779.png)
