@@ -13,5 +13,6 @@ Paulo
 [Avaliar](https://app.diagrams.net/#G1ZuOV8SYuhR8Hh-kwSCrITUzbMaYjecrO)
 
 Luis Candinho
-![image](https://user-images.githubusercontent.com/100805576/204158629-61bed68f-ba90-4b22-ac01-f361fd173615.png)
+![image](https://user-images.githubusercontent.com/100805576/204158839-cef69ba3-702d-4369-b9dd-015c06b74c5a.png)
+
 
