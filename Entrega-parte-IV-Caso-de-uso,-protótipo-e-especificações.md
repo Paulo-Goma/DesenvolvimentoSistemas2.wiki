@@ -1,8 +1,12 @@
 ## Data de entrega | Monday, 17 Sept 2022, 23:59
 Caso de uso e protótipo
 
-
+V1
 ![digrama de caso de uso](https://user-images.githubusercontent.com/100802150/200398721-b12ee22f-fefc-430b-915f-354bd2e9c5c7.png)
+
+V2
+![image](https://user-images.githubusercontent.com/93800646/204157457-91e896cf-344f-47c8-a68e-db7b245dece3.png)
+
 
 ***
 
