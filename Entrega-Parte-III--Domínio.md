@@ -7,7 +7,7 @@ https://app.diagrams.net/#G1ftFBx_W0VGzGxGss-QDPRny6IZw4u40V
 
 [Versão 1.1](https://cdn.discordapp.com/attachments/1045800002078908416/1046525929813442571/Diagrama_de_classe_de_dominio-Page-1.drawio_1.png)
 
-
+![Versão 1.1](https://cdn.discordapp.com/attachments/1045800002078908416/1046525929813442571/Diagrama_de_classe_de_dominio-Page-1.drawio_1.png)
 
 
 ***
