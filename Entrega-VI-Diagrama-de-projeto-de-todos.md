@@ -5,7 +5,8 @@ https://app.diagrams.net/#G10o4EdEPh2TaLUDIHHNjLFnMNL9ZiIXj3
 
 Luma Maeda
 https://app.diagrams.net/#G1KVa8VYybNZ1fpp15D4XvjrxfDVCSZT9Y
-![Captura de Tela (61)](https://user-images.githubusercontent.com/100802150/202922820-600aff5f-6715-4943-a011-7582086e7afb.png)
+![image](https://user-images.githubusercontent.com/100802150/204125443-e71ec236-70e4-4d15-b5d9-179e8466d642.png)
+
 
 
 Paulo
