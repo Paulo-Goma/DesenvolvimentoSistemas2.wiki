@@ -25,7 +25,7 @@ V2
 
 
 ## Vitor ferreira-42143462
-### Especificação de caso de uso:[MONITORAR BICICLETA](https://docs.google.com/document/d/1cZP71tNQRO1EZ3WflfrWAVuDD-Wevqb_QUvp_Iiwi9k/edit)
+### Especificação de caso de uso:[MONITORAR COLEÇÃO DE BICICLETAS](https://docs.google.com/document/d/1cZP71tNQRO1EZ3WflfrWAVuDD-Wevqb_QUvp_Iiwi9k/edit)
 
 ![image](https://user-images.githubusercontent.com/93800646/202881590-44f5a5ff-9c94-4bbb-8faa-7f26f18bdd44.png)
 
