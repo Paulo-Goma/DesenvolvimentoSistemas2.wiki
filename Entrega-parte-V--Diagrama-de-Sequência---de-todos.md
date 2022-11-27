@@ -18,7 +18,11 @@ Luma Maeda- 42148057
 
 
 
-Paulo Goma [avalia serviço](https://app.diagrams.net/#G1C8BNQ374xwZ3UGGAlXV-loKyd26-BS4q) depois eu tiro o texto extra e arrumo direito a imagem
+Paulo Goma 
 
-![Avaliar serviço](https://cdn.discordapp.com/attachments/434219067008614401/1043778567835766844/Avaliar_servico.drawio_11.png)
+[Versão 1.1](https://cdn.discordapp.com/attachments/1045800002078908416/1046545082771320934/Avaliar_servico.drawio_12.png)
+
+[Versão 1.2](https://cdn.discordapp.com/attachments/1045800002078908416/1046545885884076082/Avaliar_servico.drawio_13.png)
+![Versão 1.2](https://cdn.discordapp.com/attachments/1045800002078908416/1046545885884076082/Avaliar_servico.drawio_13.png)
+
 
