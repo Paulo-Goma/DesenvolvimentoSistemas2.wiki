@@ -5,7 +5,7 @@ V1
 ![digrama de caso de uso](https://user-images.githubusercontent.com/100802150/200398721-b12ee22f-fefc-430b-915f-354bd2e9c5c7.png)
 
 V2
-![image](https://user-images.githubusercontent.com/93800646/204157457-91e896cf-344f-47c8-a68e-db7b245dece3.png)
+![image](https://user-images.githubusercontent.com/93800646/204157736-9285e3dc-e814-403d-bc8b-6282cf418c68.png)
 
 
 ***
