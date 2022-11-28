@@ -35,7 +35,9 @@ V2
 ### Especificação de caso de uso:[AVALIAR](https://docs.google.com/document/d/1b8WFAaCZc061OZzD_9pLPYcRZGVMq2j9AL6UTb_507Q/edit)
 
 ![avaliar](https://user-images.githubusercontent.com/100802150/200394267-ce3648bf-c27f-4eb5-afc4-95989b456302.png)
+![avaliar bici](https://cdn.discordapp.com/attachments/1045800002078908416/1046616724901994496/Captura_de_Tela_2692.png)
 
+![avaliar app](https://cdn.discordapp.com/attachments/1045800002078908416/1046616991991074816/Captura_de_Tela_2694.png)
 
 ***
 ###  Link do Figma:https://www.figma.com/file/50P7LWjcwPO8dY8uMXMgP1/Prot%C3%B3tipo?node-id=0%3A1
