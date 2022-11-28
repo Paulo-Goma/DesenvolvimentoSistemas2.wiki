@@ -1,5 +1,6 @@
 ## Data de entrega | Monday, 17 Sept 2022, 23:59
 Caso de uso e protótipo
+[Link](https://app.diagrams.net/#G12-qY26hMwYY_k-8dXjzYOgOmFuKZx3RM)
 
 V1
 ![digrama de caso de uso](https://user-images.githubusercontent.com/100802150/200398721-b12ee22f-fefc-430b-915f-354bd2e9c5c7.png)
