@@ -1,8 +1,7 @@
 Vitor Ferreira:
 https://app.diagrams.net/#G10o4EdEPh2TaLUDIHHNjLFnMNL9ZiIXj3
 
-V2
-![image](https://user-images.githubusercontent.com/93800646/204378368-0524d9ef-2d50-4739-ad5c-a5f8328a7767.png)
+![image](https://user-images.githubusercontent.com/93800646/204415230-2ba38931-279c-40b5-8b67-2410750efb9c.png)
 
 
 
