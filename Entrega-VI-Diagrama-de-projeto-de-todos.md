@@ -14,7 +14,7 @@ V2
 
 Luma Maeda
 https://app.diagrams.net/#G1KVa8VYybNZ1fpp15D4XvjrxfDVCSZT9Y
-![image](https://user-images.githubusercontent.com/93800646/204413742-34a1b9f5-da3b-4766-a5af-c725b8a48d6c.png)
+![image](https://user-images.githubusercontent.com/93800646/204413843-1c6d7233-a01a-4bba-92c3-99b03fa10912.png)
 
 
 
