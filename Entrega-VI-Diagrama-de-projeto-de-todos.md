@@ -1,9 +1,6 @@
 Vitor Ferreira:
 https://app.diagrams.net/#G10o4EdEPh2TaLUDIHHNjLFnMNL9ZiIXj3
 
-V1
-![image](https://user-images.githubusercontent.com/93800646/202952356-d7cf97c3-53db-4bdf-aa7c-a82d050cc379.png)
-
 V2
 ![image](https://user-images.githubusercontent.com/93800646/204378368-0524d9ef-2d50-4739-ad5c-a5f8328a7767.png)
 
