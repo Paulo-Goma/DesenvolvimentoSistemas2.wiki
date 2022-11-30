@@ -13,7 +13,7 @@ V1
 ![image](https://user-images.githubusercontent.com/93800646/204371553-7e48d2d1-6351-4138-81c2-1456791bf4c2.png)
 
 V2
-![image](https://user-images.githubusercontent.com/93800646/204847115-f05f5b19-3db6-4e03-8ad8-3de15862cebe.png)
+![image](https://user-images.githubusercontent.com/93800646/204853242-d9c9fe76-7fd3-4453-845e-21f47fd708ac.png)
 
 
 
