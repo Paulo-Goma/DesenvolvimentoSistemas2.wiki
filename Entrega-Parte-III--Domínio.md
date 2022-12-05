@@ -1,6 +1,7 @@
 Parte III - diagrama de classe de Domínio
 
 https://app.diagrams.net/#G1ftFBx_W0VGzGxGss-QDPRny6IZw4u40V
+![Versão 1.0](https://raw.githubusercontent.com/Paulo-Goma/DesenvolvimentoSistemas2/3db5728107387c5e08fb7ef08194b1907b672e94/Diagrama%20de%20classe%20de%20dominio.drawio.png)
 
 [Versão 1.1](https://user-images.githubusercontent.com/100802150/200422202-9a413ac3-dabd-4857-996f-17d12ffd71b8.png)
 ![Captura de Tela (44)](https://user-images.githubusercontent.com/100802150/200422202-9a413ac3-dabd-4857-996f-17d12ffd71b8.png)
