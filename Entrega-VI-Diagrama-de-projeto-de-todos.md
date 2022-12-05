@@ -4,7 +4,7 @@ V1
 ![image](https://user-images.githubusercontent.com/93800646/204415230-2ba38931-279c-40b5-8b67-2410750efb9c.png)
 
 V2
-![image](https://user-images.githubusercontent.com/93800646/205705865-20bbe16e-d7f6-43de-a1d3-476fc836e96c.png)
+![image](https://user-images.githubusercontent.com/93800646/205708599-2b817d66-e194-4df7-91ab-91ba042d2a12.png)
 
 
 
