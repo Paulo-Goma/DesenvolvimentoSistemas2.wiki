@@ -13,10 +13,11 @@ V1
 ![image](https://user-images.githubusercontent.com/93800646/204371553-7e48d2d1-6351-4138-81c2-1456791bf4c2.png)
 
 V2
-![image](https://user-images.githubusercontent.com/93800646/204853242-d9c9fe76-7fd3-4453-845e-21f47fd708ac.png)
+![image](https://user-images.githubusercontent.com/93800646/205705219-898d5b07-d16a-4a06-ba90-cfe70492cdc2.png)
 
 V3
-![image](https://user-images.githubusercontent.com/93800646/205705219-898d5b07-d16a-4a06-ba90-cfe70492cdc2.png)
+![image](https://user-images.githubusercontent.com/93800646/205708130-79b5922d-43e0-4830-9ada-421ec1520804.png)
+
 
 
 
