@@ -22,7 +22,7 @@ Na dúvida
 
 
  Luis Candinho [devolve bicicleta](https://app.diagrams.net/#G1Yj7mp8AZ5zr6pDOYieeUb4PlviTmghq1)
-![image](https://user-images.githubusercontent.com/100802150/199820639-f796bb4b-574b-4772-9903-74035c50242b.png)
+![image](https://user-images.githubusercontent.com/100805576/205555964-96e4a89a-f9d9-4dfe-bf30-20ac7e0e7e59.png)
 
 
 
