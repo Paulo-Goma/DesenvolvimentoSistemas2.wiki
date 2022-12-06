@@ -18,6 +18,7 @@ https://app.diagrams.net/#G1KVa8VYybNZ1fpp15D4XvjrxfDVCSZT9Y
 
 Paulo
 [Avaliar](https://app.diagrams.net/#G1ZuOV8SYuhR8Hh-kwSCrITUzbMaYjecrO)
+![versao 1.1](https://cdn.discordapp.com/attachments/434219067008614401/1049539936279351306/diag_classe_de_proj.drawio.png)
 
 Luis Candinho
 ![image](https://user-images.githubusercontent.com/100805576/205562583-cc90f4d0-9d6f-4f8f-ac6d-b74806f8e617.png)
