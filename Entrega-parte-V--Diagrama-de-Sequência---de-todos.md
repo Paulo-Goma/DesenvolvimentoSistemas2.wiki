@@ -42,5 +42,6 @@ Paulo Goma
 [Versão 1.2](https://cdn.discordapp.com/attachments/1045800002078908416/1046545885884076082/Avaliar_servico.drawio_13.png)
 [versão 1.3](https://app.diagrams.net/#G1C8BNQ374xwZ3UGGAlXV-loKyd26-BS4q)
 ![versão 1.3](https://cdn.discordapp.com/attachments/434219067008614401/1046885352834609192/Avaliar_servico.drawio_18.png)
+![versao 1.4](https://cdn.discordapp.com/attachments/434219067008614401/1049528799945031831/Avaliar_servico.drawio_21.png)
 
 
